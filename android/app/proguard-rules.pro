@@ -1,0 +1,2 @@
+-keep public class com.google.mediapipe.** { *; }
+-keep public class com.google.mediapipe.framework.Graph { *; }
